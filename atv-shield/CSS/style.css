@@ -1,0 +1,155 @@
+html {
+    font-size: clamp(1rem, calc(0.5rem + 2vw), 1.625rem);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3vw 10vw 3vw 10vw;
+    background: #F7F8FD;
+
+}
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+    color: #03045E;
+}
+
+header nav ul li:last-child a {
+    background: #03045E;
+    color: white;
+    padding: 5px 10px 5px 10px;
+    border-radius: 6px;
+}
+
+header nav ul li:last-child a:hover {
+    background: #696bcb;
+}
+
+/*======banner=======*/
+
+section.banner {
+    display: flex;
+    padding: 3vw 10vw 3vw 10vw;
+    background: #F7F8FD;
+}
+
+section.banner div.text {
+    padding: 0 5vw 0 0;
+}
+
+
+section.banner h2 {
+    font-size: 2.5rem;
+    color: #03045E;
+    font-weight: bold;
+}
+
+section.banner p {
+    margin: 5vh 0 0 0;
+    color: rgba(3, 4, 94, 0.5);
+}
+
+section.banner p button {
+    background: #0098FF;
+    color: white;
+    font-size: .8rem;
+    font-weight: bold;
+    padding: 15px 20px 15px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+section.banner p button:hover {
+    background: #03045E;
+}
+
+/*======service=======*/
+
+section.service {
+    padding: 3vw 10vw 3vw 10vw;
+    text-align: center;
+}
+
+section.service h2 {
+    font-size: 1.5rem;
+    color: #03045E;
+    font-weight: bolder;
+    padding: 5vw 0vw 5vw 0vw;
+}
+
+section.service ul {
+    display: flex;
+    justify-content: center;
+    gap:10vw;
+}
+
+section.service ul h3 {
+    font-weight: bold;
+    color: #03045E;
+    padding: 1vw 0vw 1vw 0vw;
+}
+
+section.service ul p{
+    color: #7F80AC;
+    font-size: 0.7rem;
+}
+
+/*======numbers=======*/
+
+section.numbers {
+    padding: 3vw 10vw 6vw 10vw;
+    text-align: center;
+    background-color: #0098FF;
+}
+
+section.numbers h2 {
+    font-size: 2rem;
+    color: white;
+    font-weight: bolder;
+    padding: 5vw 0vw 1vw 0vw;
+}
+
+section.numbers ul {
+    display: flex;
+    justify-content: center;
+    gap:10vw;
+}
+
+section.numbers ul li p{
+    color: white;
+    font-size: 0.7rem;
+}
+
+/*======footer=======*/
+
+footer {
+display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3vw 10vw 0vw 10vw;
+    background: #F7F8FD;
+
+}
+
+footer div p {
+    color: rgba(3, 4, 94, 0.5);
+    width: 25vw;
+    padding: 3vh 0 2vh 0;
+    
+}
+
+footer div h2 {
+    font-weight: bolder;
+  
+}
+
+
+footer div ul {
+    display: flex;
+    gap: 2vw;
+}
+
